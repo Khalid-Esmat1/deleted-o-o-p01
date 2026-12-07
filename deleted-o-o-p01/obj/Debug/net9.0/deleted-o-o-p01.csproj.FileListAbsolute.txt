@@ -1,0 +1,14 @@
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\bin\Debug\net9.0\deleted-o-o-p01.exe
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\bin\Debug\net9.0\deleted-o-o-p01.deps.json
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\bin\Debug\net9.0\deleted-o-o-p01.runtimeconfig.json
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\bin\Debug\net9.0\deleted-o-o-p01.dll
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\bin\Debug\net9.0\deleted-o-o-p01.pdb
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\obj\Debug\net9.0\deleted-o-o-p01.GeneratedMSBuildEditorConfig.editorconfig
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\obj\Debug\net9.0\deleted-o-o-p01.AssemblyInfoInputs.cache
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\obj\Debug\net9.0\deleted-o-o-p01.AssemblyInfo.cs
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\obj\Debug\net9.0\deleted-o-o-p01.csproj.CoreCompileInputs.cache
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\obj\Debug\net9.0\deleted-o-o-p01.dll
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\obj\Debug\net9.0\refint\deleted-o-o-p01.dll
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\obj\Debug\net9.0\deleted-o-o-p01.pdb
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\obj\Debug\net9.0\deleted-o-o-p01.genruntimeconfig.cache
+D:\New Start\deleted-o-o-p01\deleted-o-o-p01\obj\Debug\net9.0\ref\deleted-o-o-p01.dll
